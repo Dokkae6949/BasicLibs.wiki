@@ -1,6 +1,6 @@
 #### > swap_type
 ```c
-Info: Swaps the Value of two variables
+//Info: Swaps the Value of two variables
 Params: two pointers of same type
 Returns: void
 ```
